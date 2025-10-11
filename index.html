@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Resumo do conteúdo estudado</title>
+    <style>
+        body {
+            margin: 70px;
+            margin-top: 10px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .btn-voltar {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .btn-voltar:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<!------------------------------------------------------------------------------------------->
+
+<body style="font-size: 20px;">
+
+    <!-- Introdução-->
+    
+    <h1 id="Introdução" style="margin-left: 20px;">🧭 Introdução à Web e ao <abbr title="HyperText Markup Language">HTML</abbr> <sup>©</sup></h1>
+    <p>Você já parou pra pensar <strong>como a internet funciona?</strong> Ou o que está por trás das páginas que acessamos todos os dias?</p>
+    <p>Neste post, vamos entender de forma simples <strong>a história da web</strong>, o que são <strong>clients</strong> e <strong>servers</strong>, o papel das <strong> linguagens de programação</strong> e como funciona a <strong>estrutura básica do HTML</strong>, a base de todo site.</p>
+    
+    <!--Índice-->
+
+    <p> Índice:</p> 
+
+    <ol> 
+        <li><a href="#A História da Web">A História da Web</a></li>
+        <li><a href="#O que é um Client">O que é um Client?</a></li>
+        <li><a href="#O que é um Server">O que é um Server?</a></li>
+        <li><a href="#Linguagens de Programação">Linguagens de Programação da Web</a></li>
+    </ol>
+    <hr />
+
+<!------------------------------------------------------------------------------------------->
+
+    <!-- Primeiro Título-->
+
+    <h2 id="A História da Web" style="margin-left: 20px;">🌍 A História da Web</h2> 
+
+    <p>A <strong>World Wide Web (WWW)</strong> foi criada no início dos anos 1990 por <strong>Tim Berners-Lee</strong>, um cientista do CERN, na Suíça.</p>
+    <p>Ele queria facilitar o <strong>compartilhamento de informações entre pesquisadores</strong> e acabou inventando algo que mudaria o mundo: <strong>a web</strong>.</p>
+
+    <blockquote> 
+        <ul>
+            <li><strong>Web 1.0 (anos 90)</strong> → As páginas eram simples, estáticas e com poucas imagens. O usuário só podia ler o conteúdo.</li>
+            <li><strong>Web 2.0 (anos 2000)</strong>→ Chegou a era da <strong>interatividade</strong>. Surgiram os blogs, redes sociais e sites dinâmicos.</li>
+            <li><strong>Web 3.0 (atualidade)</strong>→ A web se tornou <strong>mais inteligente</strong>, com <strong>inteligência artificial</strong>, <strong>personalização</strong> e <strong>descentralização</strong> (blockchain).</li>
+        </ul>
+    </blockquote>
+
+    <p><u><i>Hoje, usamos a web para praticamente tudo: estudar, trabalhar, fazer compras, assistir vídeos e muito mais.</i></u></p>
+    <p style="margin-top: 30px;"><a href="#Introdução" class="btn-voltar">Voltar ao início</a></p> <!-- Voltar ao ínicio-->
+    <hr />
+
+<!------------------------------------------------------------------------------------------->
+
+    <!-- Segundo Título-->
+
+    <h2 id="O que é um Client" style="margin-left: 20px;">💻 O que é um Client?</h2>
+
+    <p>O <strong>client</strong> (ou cliente) é <strong>quem faz o pedido</strong> na web.</p>
+    <p>Em outras palavras, é o <strong>seu dispositivo</strong>o (computador, celular ou tablet) que acessa um site por meio de um <strong>navegador</strong>, como:</p>
+
+    <ol>
+        <li>Google Chrome</li>
+        <li>Mozilla Firefox</li>
+        <li>Microsoft Edge</li>
+        <li>Safari</li>
+    </ol>
+
+    <p>Quando você digita um endereço como <a href="https://www.google.com/?hl=pt_BR" target="_blank">www.google.com</a>, o client envia um pedido para o servidor pedindo aquela página.</p>
+    <p>👉 <u><i>Pense no client como o seu lado da conversa com a internet</i></u>.</p>
+    <p style="margin-top: 30px;"><a href="#Introdução" class="btn-voltar">Voltar ao início</a></p> <!-- Voltar ao ínicio-->
+    <hr />
+
+<!------------------------------------------------------------------------------------------->
+
+    <!-- Terceiro Título-->
+
+    <h2 id="O que é um Server" style="margin-left: 20px;">🖥️ O que é um Server?</h2>
+
+    <p>O server (ou servidor) é quem responde ao client.</p>
+    <p>Ele é um computador potente que armazena os arquivos dos sites (imagens, textos, vídeos, códigos) e envia essas informações quando alguém acessa o endereço.</p>
+    <p>Por exemplo:</p>
+
+    <ol>
+        <li>Você digita<a href="https://www.youtube.com/" target="_blank"> www.youtube.com.</a></li>
+        <li>O <strong>client</strong> (seu navegador) pede o site.</li>
+        <li>O <strong>server</strong> do YouTube envia a página.</li>
+        <li>O navegador mostra o conteúdo pra você.</li>
+    </ol>
+    <p>👉 Resumindo:</p>
+
+    <ul>
+        <li><strong>Client = quem pede</strong></li>
+        <li><strong>Server = quem entrega</strong></li>
+    </ul>
+
+    <p style="margin-top: 30px;"><a href="#Introdução" class="btn-voltar">Voltar ao início</a></p> <!-- Voltar ao ínicio-->
+    <hr />
+
+<!------------------------------------------------------------------------------------------->
+
+    <!-- Quarto Título-->
+    
+    <h2 id="Linguagens de Programação" style="margin-left: 20px;">🧠 Linguagens de Programação da Web</h2>
+
+    <p>As <strong>linguagens de programação</strong> são como <strong>idiomas</strong> usados para dar instruções ao computador.</p>
+    <p>Na web, existem diferentes linguagens, cada uma com uma função específica:</p>
+
+    <blockquote style="margin-top: 30px;">
+        <p><mark>HTML</mark> → Estrutura o conteúdo da página (textos, imagens, títulos).</p>
+        <p><mark>CSS</mark> → Cuida do estilo (cores, tamanhos, fontes, espaçamentos).</p>
+        <p><mark>JavaScript</mark> → Torna o site interativo (menus, animações, formulários).</p>
+        <p><mark>PHP / Python / Java / Node.js</mark> → Trabalham no servidor, processando dados e criando páginas dinâmicas.</p>
+        <p><mark>SQL</mark> → Gerencia os bancos de dados.</p>
+    </blockquote>
+
+    <p style="margin-top: 30px;"><a href="#Introdução" class="btn-voltar">Voltar ao início</a></p> <!-- Voltar ao ínicio-->
+    <hr />
+    
+</body>
+</html>
